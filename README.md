@@ -1,12 +1,5 @@
-# The Ruvi Collection — Coming soon
+# admin.theruvicollection.in
 
-The one-page "Coming soon" site at **https://theruvicollection.in** (www and the old
-srujanchary02.github.io/theruvicollection address redirect here).
-
-The source lives in the shop project (repo `theruvicollection-shop`, folder `coming-soon/`). To publish a change, run this from that project:
-
-    bash tools/publish-coming-soon.sh
-
-`CNAME` tells GitHub Pages to serve this repo at theruvicollection.in — keep it.
-
-The full shop (development copy, hidden from Google) is at https://admin.theruvicollection.in/index.html
+Forwards to the shop manager on the live site (https://theruvicollection.in/admin.html); any other path goes
+to the same page on theruvicollection.in. The shop itself is published from the theruvicollection-shop repo.
+The former "Coming soon" page is in this repo's history (commit b36d909 and earlier).

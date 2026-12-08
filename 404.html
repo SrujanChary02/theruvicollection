@@ -2,10 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+  <meta name="robots" content="noindex" />
   <title>The Ruvi Collection</title>
-  <link rel="canonical" href="https://theruvicollection.in/" />
-  <!-- Any wrong address goes back to the home page (works on theruvicollection.in and on the github.io address) -->
-  <script>location.replace(location.hostname.endsWith("github.io") ? "/" + location.pathname.split("/")[1] + "/" : "/");</script>
+  <script>
+    // Old admin.theruvicollection.in links (e.g. /index.html, /policies.html) → same page on the live site
+    location.replace("https://theruvicollection.in" + location.pathname + location.search + location.hash);
+  </script>
 </head>
-<body><p>Taking you to <a href="/">The Ruvi Collection</a>…</p></body>
+<body><p><a href="https://theruvicollection.in/">Go to theruvicollection.in</a></p></body>
 </html>
